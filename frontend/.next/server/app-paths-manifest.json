@@ -1,0 +1,17 @@
+{
+  "/(marketing)/about/page": "app/(marketing)/about/page.js",
+  "/(marketing)/contact/page": "app/(marketing)/contact/page.js",
+  "/(marketing)/faq/page": "app/(marketing)/faq/page.js",
+  "/(marketing)/page": "app/(marketing)/page.js",
+  "/(marketing)/solutions/page": "app/(marketing)/solutions/page.js",
+  "/(marketing)/team/page": "app/(marketing)/team/page.js",
+  "/_global-error/page": "app/_global-error/page.js",
+  "/_not-found/page": "app/_not-found/page.js",
+  "/admin/blog/page": "app/admin/blog/page.js",
+  "/admin/call-logs/page": "app/admin/call-logs/page.js",
+  "/admin/faq/page": "app/admin/faq/page.js",
+  "/admin/kb/page": "app/admin/kb/page.js",
+  "/admin/login/page": "app/admin/login/page.js",
+  "/admin/page": "app/admin/page.js",
+  "/admin/settings/page": "app/admin/settings/page.js"
+}

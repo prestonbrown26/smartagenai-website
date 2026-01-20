@@ -1,0 +1,60 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - banner [ref=e3]:
+      - generic [ref=e4]:
+        - link "SmartAgentAI" [ref=e5] [cursor=pointer]:
+          - /url: /
+        - navigation [ref=e6]:
+          - link "Solutions" [ref=e7] [cursor=pointer]:
+            - /url: /solutions
+          - link "About" [ref=e8] [cursor=pointer]:
+            - /url: /about
+          - link "Team" [ref=e9] [cursor=pointer]:
+            - /url: /team
+          - link "FAQ" [ref=e10] [cursor=pointer]:
+            - /url: /faq
+          - link "Blog" [ref=e11] [cursor=pointer]:
+            - /url: /blog
+          - link "Contact" [ref=e12] [cursor=pointer]:
+            - /url: /contact
+        - link "Book a call" [ref=e13] [cursor=pointer]:
+          - /url: https://cal.com
+    - main [ref=e14]:
+      - generic [ref=e16]:
+        - generic [ref=e17]: Contact
+        - heading "Talk with our team." [level=1] [ref=e18]
+        - paragraph [ref=e19]: Share your goals and we will respond within one business day.
+        - generic [ref=e20]:
+          - generic [ref=e21]:
+            - generic [ref=e22]:
+              - text: Name
+              - textbox "Name" [ref=e23]: Test User
+            - generic [ref=e24]:
+              - text: Email
+              - textbox "Email" [ref=e25]: test@example.com
+          - generic [ref=e26]:
+            - text: Message
+            - textbox "Message" [ref=e27]: Hello there.
+          - button "Send message" [ref=e28] [cursor=pointer]
+          - paragraph [ref=e29]: Something went wrong. Try again.
+    - contentinfo [ref=e30]:
+      - generic [ref=e31]:
+        - paragraph [ref=e33]: © 2026 SmartAgentAI. All rights reserved.
+        - generic [ref=e34]:
+          - link "Solutions" [ref=e35] [cursor=pointer]:
+            - /url: /solutions
+          - link "About" [ref=e36] [cursor=pointer]:
+            - /url: /about
+          - link "Team" [ref=e37] [cursor=pointer]:
+            - /url: /team
+          - link "FAQ" [ref=e38] [cursor=pointer]:
+            - /url: /faq
+          - link "Blog" [ref=e39] [cursor=pointer]:
+            - /url: /blog
+          - link "Contact" [ref=e40] [cursor=pointer]:
+            - /url: /contact
+  - alert [ref=e41]
+```

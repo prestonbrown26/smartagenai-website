@@ -1,0 +1,53 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - complementary [ref=e3]:
+      - generic [ref=e4]: SmartAgentAI
+      - navigation [ref=e5]:
+        - link "Overview" [ref=e6] [cursor=pointer]:
+          - /url: /admin
+        - link "Call Logs" [ref=e7] [cursor=pointer]:
+          - /url: /admin/call-logs
+        - link "Knowledge Base" [ref=e8] [cursor=pointer]:
+          - /url: /admin/kb
+        - link "Blog" [ref=e9] [cursor=pointer]:
+          - /url: /admin/blog
+        - link "FAQ" [ref=e10] [cursor=pointer]:
+          - /url: /admin/faq
+        - link "Settings" [ref=e11] [cursor=pointer]:
+          - /url: /admin/settings
+      - button "Sign out" [ref=e12] [cursor=pointer]
+    - generic [ref=e14]:
+      - generic [ref=e15]:
+        - heading "Call Logs" [level=1] [ref=e16]
+        - paragraph [ref=e17]: Review Retell activity and transcripts.
+      - generic [ref=e18]:
+        - generic [ref=e20]:
+          - generic [ref=e21]:
+            - text: Search
+            - textbox "Search" [ref=e22]
+          - generic [ref=e23]:
+            - text: Start date
+            - textbox "Start date" [ref=e24]
+          - generic [ref=e25]:
+            - text: End date
+            - textbox "End date" [ref=e26]
+          - generic [ref=e27]:
+            - text: Reviewed
+            - combobox "Reviewed" [ref=e28]:
+              - option "All" [selected]
+              - option "Reviewed"
+              - option "Not reviewed"
+        - table [ref=e31]:
+          - rowgroup [ref=e32]:
+            - row "ID Phone Started Duration Reviewed" [ref=e33]:
+              - columnheader "ID" [ref=e34]
+              - columnheader "Phone" [ref=e35]
+              - columnheader "Started" [ref=e36]
+              - columnheader "Duration" [ref=e37]
+              - columnheader "Reviewed" [ref=e38]
+          - rowgroup
+  - alert [ref=e39]
+```

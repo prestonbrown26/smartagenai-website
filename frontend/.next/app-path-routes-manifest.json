@@ -1,0 +1,17 @@
+{
+  "/(marketing)/about/page": "/about",
+  "/(marketing)/contact/page": "/contact",
+  "/(marketing)/faq/page": "/faq",
+  "/(marketing)/page": "/",
+  "/(marketing)/solutions/page": "/solutions",
+  "/(marketing)/team/page": "/team",
+  "/_global-error/page": "/_global-error",
+  "/_not-found/page": "/_not-found",
+  "/admin/blog/page": "/admin/blog",
+  "/admin/call-logs/page": "/admin/call-logs",
+  "/admin/faq/page": "/admin/faq",
+  "/admin/kb/page": "/admin/kb",
+  "/admin/login/page": "/admin/login",
+  "/admin/page": "/admin",
+  "/admin/settings/page": "/admin/settings"
+}
